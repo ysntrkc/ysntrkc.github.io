@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\setlength{\parindent}{0pt}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[left=1.06cm,top=1.2cm,right=1.06cm,bottom=0.8cm]{geometry}
+
+\begin{document}
+\begin{center}
+    \textbf{Yasin Tarakçı}\\
+    \hrulefill
+\end{center}
+
+\begin{center}
+    İstanbul, Türkiye \textbullet \
+    yasintarakci42@gmail.com \textbullet \
+    +90 (535) 269 14 02 \textbullet \
+    \href{https://github.com/ysntrkc}{GitHub: ysntrkc} \textbullet \
+    \href{https://www.linkedin.com/in/yasintarakci}{LinkedIn: yasintarakci}
+\end{center}
+
+\vspace{0.5pt}
+
+\begin{center}
+    \textbf{Profile}
+\end{center}
+
+Computer engineer and software developer specializing in backend architecture and microservices, primarily using Node.js alongside Spring Boot in select projects. Lead backend developer of an e-tendering platform that connects a manufacturer's procurement process to its supplier network through SAP integration and AI-assisted bid evaluation, and spearheaded 90\% of the backend development for 5 core applications used by over 1,500 employees. Increasingly focused on bringing AI/ML capabilities into production backends — designing and shipping LLM- and vision-language-model-powered services for procurement decision support, support automation, and document understanding. Alongside my industry experience, I am pursuing an MSc in Computer Engineering with research in computer vision and deep learning, with a peer-reviewed IEEE SIU 2026 paper on wavelet-based losses for virtual staining. I thrive in dynamic environments, bridging robust software engineering with applied AI.
+
+\vspace{6pt}
+
+\begin{center}
+    \textbf{Experience}
+\end{center}
+\textbf{MDP Group} \hfill İstanbul, Türkiye
+
+\textbf{Software Developer} \hfill Sep 2022 -- Present
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item Lead backend developer of an enterprise e-tendering platform that digitizes the full tender lifecycle between a manufacturer and its supplier network, supporting 4+ tender types — each with its own bidding rules, stage progression, approval flow, and supplier notification logic — on a Node.js backend with PostgreSQL, RabbitMQ, Redis, and Docker.
+    \item Built the real-time bidding layer with Socket.IO (WebSockets) and Redis, so that during live tenders every participant sees price and ranking changes the moment they happen, with Redis-backed state and pub/sub keeping connected clients consistent under concurrent bids.
+    \item Built the SAP integration layer for the platform, synchronizing material, supplier, and purchasing data between the tender system and the customer's SAP ERP so that tenders are created and awarded against the system of record instead of manually re-entered data.
+    \item Designed an AI-assisted bid evaluation module that scores offers beyond unit price — weighing delivery lead time, payment terms, historical supplier performance, and compliance criteria — and produces LLM-generated comparative summaries, giving buyers explainable, multi-criteria support for award decisions.
+    \item Designed and built an end-to-end LLM-powered support-ticket recommendation service: tickets and attached screenshots are cleaned, enriched with vision-language model (VLM) descriptions, embedded, and stored in a vector store, so incoming tickets retrieve semantically similar historical cases and an LLM drafts candidate resolutions; prototyped with open-source LLMs, then migrated the inference layer to Azure AI Foundry without changing retrieval or prompt logic.
+    \item Delivered an end-to-end AI-driven document compliance and information-extraction service for enterprise document workflows (signature circulars, occupational health \& safety certificates, ISO certifications) — owned the OCR + LLM pipeline, extraction schema, validation rules, and integration into existing backend applications.
+    \item Developed and maintained scalable backend applications using Node.js, RabbitMQ, Docker, and databases (MSSQL, PostgreSQL, MongoDB) to support microservice architectures for high-performance systems.
+    \item Spearheaded the development of 90\% of 5 core applications in a major B2B project, actively used by over 1,500 employees, ensuring reliability and efficiency across all platforms.
+    \item Collaborated with cross-functional teams to design and deliver tailored software solutions for clients such as Çimsa and Borusan, meeting business goals and tight deadlines.
+    \item Integrated CI/CD pipelines using Jenkins and containerized environments with Docker to streamline deployment processes, reducing downtime and increasing operational efficiency by 65\%.
+    \item Actively contributed to enhancing the company's flagship product, oneri.io, by implementing new features and optimizing existing functionalities.
+    \item Currently extending my backend stack into the Java/Spring Boot ecosystem by working on a B2B microservice-based HR application, building services end-to-end and deepening practical experience with the Spring framework, JPA, and microservice patterns.
+\end{itemize}
+
+\vspace{6pt}
+
+\textbf{Xometry Türkiye (formerly Tridi)} \hfill İstanbul, Türkiye
+
+\textbf{Data Science Intern} \hfill Jun 2022 -- Aug 2022
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item Designed and developed a Python-based dashboard application delivering actionable insights into order counts and cash flow, reducing reporting time by 75\%.
+    \item Researched and implemented an unsupervised point cloud clustering algorithm that automated part classification previously handled manually by two employees.
+\end{itemize}
+
+\vspace{6pt}
+
+\textbf{TÜBİTAK} \hfill İstanbul, Türkiye
+
+\textbf{Undergraduate Research Assistant} \hfill Apr 2022 -- Jul 2023
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item Conducted in-depth research on Federated Averaging and Semi-Supervised Federated Learning, evaluating state-of-the-art methodologies.
+    \item Implemented three distinct Semi-Supervised Federated Learning and Supervised Federated Averaging methods, achieving improved model accuracy with medical datasets, and presented findings to supervisors.
+\end{itemize}
+
+\vspace{6pt}
+
+\begin{center}
+    \textbf{Publications}
+\end{center}
+
+Y. Tarak\c{c}\i{} and G. Bilgin, ``Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H\&E in Breast Cancer Histopathology Images,'' in \textit{2026 34th Signal Processing and Communications Applications Conference (SIU)}, 2026, pp. 1--4, \href{https://doi.org/10.1109/SIU71813.2026.11636639}{doi:10.1109/SIU71813.2026.11636639}.
+
+\vspace{6pt}
+
+\begin{center}
+    \textbf{Education}
+\end{center}
+\textbf{Yıldız Technical University} \hfill İstanbul, Türkiye
+
+Master's Degree (MSc), Computer Engineering \hfill Feb 2025 -- Present
+
+GPA: 4.0/4.0
+
+Research Focus: Computer vision, deep learning, and image-to-image generation, with thesis work centered on generating Immunohistochemistry (IHC) images from Hematoxylin and Eosin (H\&E) stained images of breast cancer.
+
+Additional Topics \& Coursework: Traditional machine learning methods, algorithm analysis, computational semantics, and algorithms and analysis.
+
+\vspace{6pt}
+
+\textbf{Marmara University} \hfill İstanbul, Türkiye
+
+Bachelor's Degree, Computer Science and Engineering \hfill Sep 2018 -- Jun 2023
+
+GPA: 3.4/4.0 (Honor Student)
+
+Relevant Coursework: Data Structures and Algorithms, Machine Learning, Artificial Intelligence, Database Systems, Object-Oriented Software Design, Software Engineering, Data Mining, Deep Learning.
+
+Graduation Project: Modified and compared various Semi-Supervised Federated Learning models to enhance the performance of AI-driven medical data analysis, focusing on adapting existing methodologies and analyzing their effectiveness on real-world datasets.
+
+\vspace{6pt}
+
+\begin{center}
+    \textbf{Skills}
+\end{center}
+
+\textbf{Programming Languages:} JavaScript, Python, Java, SQL, C
+
+\textbf{Frameworks and Libraries:} Node.js, Spring Boot, PyTorch, TensorFlow, Hugging Face Transformers
+
+\textbf{Tools \& Technologies:} Git, Docker, Jenkins, RabbitMQ, Redis, Socket.IO / WebSockets, PostgreSQL, MSSQL, MongoDB, SAP ERP integration, Azure AI Foundry, vector stores
+
+\textbf{AI \& ML Integration:} LLM application development, Vision-Language Models, embedding pipelines, retrieval-augmented generation (RAG), OCR + LLM document extraction, LLM-assisted decision support
+
+\textbf{Development Practices:} Microservice Architecture, Event-Driven Messaging, REST API Design, CI/CD, Agile Development
+
+\textbf{Soft Skills:} Problem-solving and analytical thinking; collaboration and communication; adaptability and fast learning; leadership and mentoring.
+
+\vspace{6pt}
+
+\begin{center}
+    \textbf{Leadership \& Activities}
+\end{center}
+
+\textbf{Marmara University Computer Engineering Club (MACSEC)} \hfill İstanbul, Türkiye
+
+\textbf{Board Member and AI Committee Head}
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item Founded and led the club's AI committee, organizing workshops and AI-focused initiatives, and presented academic research findings at university events.
+\end{itemize}
+
+\end{document}

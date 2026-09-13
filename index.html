@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasin Tarakçı — Software Developer &amp; AI/ML</title>
+<meta name="description" content="Yasin Tarakçı — Software Developer specializing in backend architecture and applied AI/ML. Portfolio, experience, projects, and publications.">
+<meta name="theme-color" content="#0d1117">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yasin Tarakçı — Software Developer & AI/ML">
+<meta property="og:description" content="Backend-focused software developer building production AI systems. Portfolio, experience, and publications.">
+<meta property="og:image" content="https://ysntrkc.github.io/assets/og-image.png">
+<meta property="og:url" content="https://ysntrkc.github.io/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yasin Tarakçı — Software Developer & AI/ML">
+<meta name="twitter:description" content="Backend-focused software developer building production AI systems. Portfolio, experience, and publications.">
+<meta name="twitter:image" content="https://ysntrkc.github.io/assets/og-image.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top">YT</a>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="about">
+    <div class="wrap">
+      <p class="eyebrow">İSTANBUL, TÜRKİYE</p>
+      <h1>Yasin Tarakçı</h1>
+      <p class="lede">
+        Software Developer specializing in backend architecture and microservices, increasingly
+        focused on bringing AI/ML capabilities into production &mdash; LLM- and vision-language-model-powered
+        services for decision support, support automation, and document understanding. Currently a
+        Software Developer at <strong>MDP Group</strong>, and pursuing an MSc in Computer Engineering
+        with research in computer vision and deep learning.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="cv/yasin_tarakci_cv.pdf" download>Download CV</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Software Developer</h3>
+          <span class="role-meta">MDP Group &middot; İstanbul &middot; Sep 2022 &ndash; Present</span>
+        </div>
+        <ul>
+          <li>Lead backend developer of an enterprise e-tendering platform digitizing the full tender lifecycle between a manufacturer and its supplier network &mdash; 4+ tender types, Node.js, PostgreSQL, RabbitMQ, Redis, Docker.</li>
+          <li>Built the real-time bidding layer with Socket.IO and Redis pub/sub, and the SAP integration layer synchronizing material, supplier, and purchasing data with the customer's ERP.</li>
+          <li>Designed an AI-assisted bid evaluation module scoring offers on lead time, payment terms, supplier performance, and compliance, with LLM-generated comparative summaries for buyers.</li>
+          <li>Built an end-to-end LLM-powered support-ticket recommendation service: tickets and screenshots enriched with vision-language model descriptions, embedded, and retrieved via a vector store to draft candidate resolutions.</li>
+          <li>Delivered an AI-driven document compliance and information-extraction service (OCR + LLM pipeline) for enterprise document workflows.</li>
+          <li>Spearheaded 90% of the backend development of 5 core applications used by 1,500+ employees; CI/CD with Jenkins and Docker reduced downtime and increased operational efficiency by 65%.</li>
+        </ul>
+      </article>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Data Science Intern</h3>
+          <span class="role-meta">Xometry Türkiye (formerly Tridi) &middot; İstanbul &middot; Jun &ndash; Aug 2022</span>
+        </div>
+        <ul>
+          <li>Designed a Python-based dashboard delivering order-count and cash-flow insights, reducing reporting time by 75%.</li>
+          <li>Researched and implemented an unsupervised point-cloud clustering algorithm automating part classification previously handled manually.</li>
+        </ul>
+      </article>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Undergraduate Research Assistant</h3>
+          <span class="role-meta">TÜBİTAK &middot; İstanbul &middot; Apr 2022 &ndash; Jul 2023</span>
+        </div>
+        <ul>
+          <li>Conducted research on Federated Averaging and Semi-Supervised Federated Learning for medical-data settings.</li>
+          <li>Implemented and benchmarked three Semi-Supervised Federated Learning variants against Supervised FedAvg baselines, improving accuracy under limited-label conditions.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>E-tendering AI decision support</h3>
+          <p>Multi-criteria bid scoring beyond unit price &mdash; lead time, payment terms, historical supplier performance, and compliance &mdash; with an LLM layer producing explainable comparative summaries for buyers.</p>
+        </article>
+        <article class="card">
+          <h3>LLM-powered support ticket recommendation</h3>
+          <p>Tickets and screenshots normalized, enriched with vision-language model descriptions, embedded, and stored in a vector store; incoming tickets retrieve similar historical cases and an LLM drafts a candidate resolution.</p>
+        </article>
+        <article class="card">
+          <h3>Document compliance &amp; OCR pipeline</h3>
+          <p>End-to-end OCR + LLM pipeline for enterprise document workflows (signature circulars, OHS certificates, ISO certifications) &mdash; extraction schema, validation rules, and backend integration.</p>
+        </article>
+        <article class="card">
+          <h3>H&amp;E &rarr; IHC image generation (MSc Thesis)</h3>
+          <p>Generative deep learning pipeline translating H&amp;E-stained breast cancer histopathology images into virtual IHC stains, with a wavelet-based loss function for improved staining fidelity.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <p class="pub">
+        Y. Tarakçı and G. Bilgin, &ldquo;Wavelet-Based Loss Function Approach for Synthetic IHC Generation from
+        H&amp;E in Breast Cancer Histopathology Images,&rdquo; in <em>2026 34th Signal Processing and Communications
+        Applications Conference (SIU)</em>, 2026, pp. 1&ndash;4.
+        <a href="https://doi.org/10.1109/SIU71813.2026.11636639" target="_blank" rel="noopener">doi:10.1109/SIU71813.2026.11636639</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>MSc, Computer Engineering</h3>
+          <span class="role-meta">Yıldız Technical University &middot; İstanbul &middot; Feb 2025 &ndash; Present</span>
+        </div>
+        <p>GPA: 4.0/4.0. Research focus: computer vision, deep learning, and image-to-image generation; thesis on generating Immunohistochemistry (IHC) images from H&amp;E stained breast cancer slides.</p>
+      </article>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>BSc, Computer Science and Engineering</h3>
+          <span class="role-meta">Marmara University &middot; İstanbul &middot; Sep 2018 &ndash; Jun 2023</span>
+        </div>
+        <p>GPA: 3.4/4.0 (Honor Student). Graduation project: modified and benchmarked several Semi-Supervised Federated Learning architectures on real-world medical datasets.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <p>Node.js, Spring Boot, PostgreSQL, MSSQL, MongoDB, Redis, RabbitMQ, Socket.IO / WebSockets, Docker, Jenkins, SAP ERP integration</p>
+        </div>
+        <div class="skill-group">
+          <h3>AI &amp; ML</h3>
+          <p>PyTorch, TensorFlow, Hugging Face Transformers, LLMs &amp; VLMs, RAG, embeddings &amp; vector search, OCR + LLM document extraction, Federated Learning, GANs / Diffusion</p>
+        </div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <p>JavaScript, Python, Java, SQL, C</p>
+        </div>
+        <div class="skill-group">
+          <h3>Practices</h3>
+          <p>Microservice Architecture, Event-Driven Messaging, REST API Design, CI/CD, Agile Development</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="contact-row">
+        <a class="btn btn-primary" href="mailto:yasintarakci42@gmail.com">yasintarakci42@gmail.com</a>
+        <a class="btn btn-ghost" href="https://github.com/ysntrkc" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/yasintarakci" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="cv/yasin_tarakci_cv.pdf" download>Download CV</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Yasin Tarakçı</p>
+  </div>
+</footer>
+
+</body>
+</html>
