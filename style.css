@@ -24,7 +24,7 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 40px; }
 
 body {
   margin: 0;
@@ -250,6 +250,28 @@ h2 {
   font-size: 0.92rem;
 }
 
+#open-source .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card .card-tech {
+  margin-top: 0.7rem;
+  font-size: 0.82rem;
+}
+
+.card .card-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 0.8rem;
+}
+
+.card-links a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* Publications */
 .pub {
   background: var(--bg-elevated);
@@ -294,7 +316,9 @@ footer p {
 /* Responsive */
 @media (max-width: 640px) {
   .hero h1 { font-size: 1.9rem; }
-  .nav a { font-size: 0.82rem; }
+  html { scroll-padding-top: 100px; }
+  .nav nav { gap: 0.1rem; }
+  .nav a { font-size: 0.82rem; padding: 0.15rem 0.35rem; }
   .grid, .skills-grid { grid-template-columns: 1fr; }
   section { padding: 2.2rem 0; }
 }
