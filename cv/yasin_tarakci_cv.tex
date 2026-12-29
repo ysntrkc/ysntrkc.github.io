@@ -1,11 +1,18 @@
 \documentclass[11pt]{article}
 \setlength{\parindent}{0pt}
-\usepackage{hyperref}
 \usepackage{enumitem}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage[english]{babel}
 \usepackage[left=1.06cm,top=1.2cm,right=1.06cm,bottom=0.8cm]{geometry}
+
+\usepackage[hidelinks,pdftitle={Yasin Tarakçı - Resume},pdfauthor={Yasin Tarakçı}]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\hyphenpenalty=10000
+\emergencystretch=1em
 
 \begin{document}
 \begin{center}
@@ -27,7 +34,7 @@
     \textbf{Profile}
 \end{center}
 
-Computer engineer and software developer specializing in backend architecture and microservices, primarily using Node.js alongside Spring Boot in select projects. Lead backend developer of an e-tendering platform that connects a manufacturer's procurement process to its supplier network through SAP integration and AI-assisted bid evaluation, and spearheaded 90\% of the backend development for 5 core applications used by over 1,500 employees. Increasingly focused on bringing AI/ML capabilities into production backends — designing and shipping LLM- and vision-language-model-powered services for procurement decision support, support automation, and document understanding. Alongside my industry experience, I am pursuing an MSc in Computer Engineering with research in computer vision and deep learning, with a peer-reviewed IEEE SIU 2026 paper on wavelet-based losses for virtual staining. I thrive in dynamic environments, bridging robust software engineering with applied AI.
+Software developer with four years of experience, specializing in backend systems with Node.js, and also working with Java and Spring Boot. Currently leading the backend of an e-tendering platform integrated with SAP. Also working on AI services that use LLMs and vision models for customer support and document verification. MSc student in Computer Engineering with research in computer vision and deep learning, and a published IEEE conference paper.
 
 \vspace{6pt}
 
@@ -38,18 +45,20 @@ Computer engineer and software developer specializing in backend architecture an
 
 \textbf{Software Developer} \hfill Sep 2022 -- Present
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
-    \item Lead backend developer of an enterprise e-tendering platform that digitizes the full tender lifecycle between a manufacturer and its supplier network, supporting 4+ tender types — each with its own bidding rules, stage progression, approval flow, and supplier notification logic — on a Node.js backend with PostgreSQL, RabbitMQ, Redis, and Docker.
-    \item Built the real-time bidding layer with Socket.IO (WebSockets) and Redis, so that during live tenders every participant sees price and ranking changes the moment they happen, with Redis-backed state and pub/sub keeping connected clients consistent under concurrent bids.
-    \item Built the SAP integration layer for the platform, synchronizing material, supplier, and purchasing data between the tender system and the customer's SAP ERP so that tenders are created and awarded against the system of record instead of manually re-entered data.
-    \item Designed an AI-assisted bid evaluation module that scores offers beyond unit price — weighing delivery lead time, payment terms, historical supplier performance, and compliance criteria — and produces LLM-generated comparative summaries, giving buyers explainable, multi-criteria support for award decisions.
-    \item Designed and built an end-to-end LLM-powered support-ticket recommendation service: tickets and attached screenshots are cleaned, enriched with vision-language model (VLM) descriptions, embedded, and stored in a vector store, so incoming tickets retrieve semantically similar historical cases and an LLM drafts candidate resolutions; prototyped with open-source LLMs, then migrated the inference layer to Azure AI Foundry without changing retrieval or prompt logic.
-    \item Delivered an end-to-end AI-driven document compliance and information-extraction service for enterprise document workflows (signature circulars, occupational health \& safety certificates, ISO certifications) — owned the OCR + LLM pipeline, extraction schema, validation rules, and integration into existing backend applications.
-    \item Developed and maintained scalable backend applications using Node.js, RabbitMQ, Docker, and databases (MSSQL, PostgreSQL, MongoDB) to support microservice architectures for high-performance systems.
-    \item Spearheaded the development of 90\% of 5 core applications in a major B2B project, actively used by over 1,500 employees, ensuring reliability and efficiency across all platforms.
-    \item Collaborated with cross-functional teams to design and deliver tailored software solutions for clients such as Çimsa and Borusan, meeting business goals and tight deadlines.
-    \item Integrated CI/CD pipelines using Jenkins and containerized environments with Docker to streamline deployment processes, reducing downtime and increasing operational efficiency by 65\%.
-    \item Actively contributed to enhancing the company's flagship product, oneri.io, by implementing new features and optimizing existing functionalities.
-    \item Currently extending my backend stack into the Java/Spring Boot ecosystem by working on a B2B microservice-based HR application, building services end-to-end and deepening practical experience with the Spring framework, JPA, and microservice patterns.
+    \item Lead the backend of an enterprise e-tendering platform for Şölen and a second enterprise customer, and also work on its AI features and React frontend. The platform supports five tender types, including live auctions (Node.js, Express, SQL Server, Redis, RabbitMQ, SAP).
+    \item Built real-time bidding with Socket.IO and Redis, so participants see price and ranking changes as they happen.
+    \item Built a bid evaluation engine that scores suppliers on price, delivery, quality and compliance, and shows buyers how each score was calculated.
+    \item Automated tender creation from SAP purchase requisitions, and sent the results back to SAP as purchase orders and contracts.
+    \item Integrated AI negotiation and chat assistant services, built by other developers, into the e-tendering platform.
+    \item Developed core modules of JetSRM, a supplier relationship management product used by companies such as Köksan and Fraport TAV, as part of a larger team.
+    \item Built JetSRM's supplier evaluation with configurable criteria, surveys and score history, and a reporting module in which administrators create report pages from SAP data without code changes.
+    \item Designed and built a RAG service that finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources (Python, FastAPI, PostgreSQL, pgvector). It runs on local open-source models or on Azure.
+    \item Improved the RAG service by describing screenshots with a vision model, reranking search results, and holding back suggestions with low confidence.
+    \item Extended an AI document verification service with new rules, and connected it to the supplier portal and SAP.
+    \item Developed 90\% of the backend of five core applications in a major B2B project, used by over 1,500 employees.
+    \item Set up CI/CD with Jenkins and Docker, reducing downtime and increasing operational efficiency by 65\%.
+    \item Contributed features to oneri.io, the company's flagship continuous improvement product, over three years, and built integrations that import employee data from customer systems.
+    \item Working on a B2B human resources application built as microservices with Java and Spring Boot.
 \end{itemize}
 
 \vspace{6pt}
@@ -58,8 +67,8 @@ Computer engineer and software developer specializing in backend architecture an
 
 \textbf{Data Science Intern} \hfill Jun 2022 -- Aug 2022
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
-    \item Designed and developed a Python-based dashboard application delivering actionable insights into order counts and cash flow, reducing reporting time by 75\%.
-    \item Researched and implemented an unsupervised point cloud clustering algorithm that automated part classification previously handled manually by two employees.
+    \item Built a Python dashboard for order counts and cash flow, reducing reporting time by 75\%.
+    \item Implemented an unsupervised point cloud clustering algorithm that automated part classification previously done manually by two employees.
 \end{itemize}
 
 \vspace{6pt}
@@ -68,8 +77,20 @@ Computer engineer and software developer specializing in backend architecture an
 
 \textbf{Undergraduate Research Assistant} \hfill Apr 2022 -- Jul 2023
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
-    \item Conducted in-depth research on Federated Averaging and Semi-Supervised Federated Learning, evaluating state-of-the-art methodologies.
-    \item Implemented three distinct Semi-Supervised Federated Learning and Supervised Federated Averaging methods, achieving improved model accuracy with medical datasets, and presented findings to supervisors.
+    \item Researched federated learning for medical data, and implemented three semi-supervised and supervised methods that improved model accuracy on medical datasets.
+\end{itemize}
+
+\vspace{6pt}
+
+\newpage
+\begin{center}
+    \textbf{Open Source Projects}
+\end{center}
+\begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
+    \item \textbf{Reprise} (\href{https://reprise.fyi}{reprise.fyi}): offline workout log that syncs between devices, with a REST API, web and Android apps, and an MCP server for AI assistants. Java, Spring Boot, PostgreSQL, React, TypeScript, Kotlin.
+    \item \textbf{FocusFlow} (\href{https://focusflow.ysntrkc.dev}{focusflow.ysntrkc.dev}): focus timer and planner that keeps one timer in sync across web, desktop and Android. Java, Spring Boot, PostgreSQL, React, TypeScript, Tauri, Kotlin Multiplatform.
+    \item \textbf{Breaksmith} (\href{https://github.com/ysntrkc/breaksmith}{github.com/ysntrkc/breaksmith}): break reminder for desktop, based on the open source app Stretchly and rewritten from Electron to Rust. Rust, Tauri, JavaScript.
+    \item \textbf{TrackBack} (\href{https://trackback.ysntrkc.dev}{trackback.ysntrkc.dev}): Spotify listening insights that reads the user's data export entirely in the browser. Python, FastAPI, React.
 \end{itemize}
 
 \vspace{6pt}
@@ -91,9 +112,9 @@ Master's Degree (MSc), Computer Engineering \hfill Feb 2025 -- Present
 
 GPA: 4.0/4.0
 
-Research Focus: Computer vision, deep learning, and image-to-image generation, with thesis work centered on generating Immunohistochemistry (IHC) images from Hematoxylin and Eosin (H\&E) stained images of breast cancer.
+Research Focus: Computer vision, deep learning and image generation. My thesis generates Immunohistochemistry (IHC) images from Hematoxylin and Eosin (H\&E) stained images of breast cancer.
 
-Additional Topics \& Coursework: Traditional machine learning methods, algorithm analysis, computational semantics, and algorithms and analysis.
+Additional Topics \& Coursework: Machine learning, algorithm analysis and computational semantics.
 
 \vspace{6pt}
 
@@ -105,7 +126,7 @@ GPA: 3.4/4.0 (Honor Student)
 
 Relevant Coursework: Data Structures and Algorithms, Machine Learning, Artificial Intelligence, Database Systems, Object-Oriented Software Design, Software Engineering, Data Mining, Deep Learning.
 
-Graduation Project: Modified and compared various Semi-Supervised Federated Learning models to enhance the performance of AI-driven medical data analysis, focusing on adapting existing methodologies and analyzing their effectiveness on real-world datasets.
+Graduation Project: Adapted and compared semi-supervised federated learning models on medical datasets.
 
 \vspace{6pt}
 
@@ -113,15 +134,15 @@ Graduation Project: Modified and compared various Semi-Supervised Federated Lear
     \textbf{Skills}
 \end{center}
 
-\textbf{Programming Languages:} JavaScript, Python, Java, SQL, C
+\textbf{Programming Languages:} JavaScript, TypeScript, Python, Java, Kotlin, Rust, SQL, C
 
-\textbf{Frameworks and Libraries:} Node.js, Spring Boot, PyTorch, TensorFlow, Hugging Face Transformers
+\textbf{Frameworks and Libraries:} Node.js, Express, Spring Boot, FastAPI, React, Tauri, Kotlin Multiplatform, Jetpack Compose, PyTorch, TensorFlow, Hugging Face Transformers
 
-\textbf{Tools \& Technologies:} Git, Docker, Jenkins, RabbitMQ, Redis, Socket.IO / WebSockets, PostgreSQL, MSSQL, MongoDB, SAP ERP integration, Azure AI Foundry, vector stores
+\textbf{Tools \& Technologies:} Git, Docker, Jenkins, GitHub Actions, Linux, RabbitMQ, Redis, Socket.IO, SQL Server, PostgreSQL, MongoDB, pgvector, SAP integration, Azure AI Foundry
 
-\textbf{AI \& ML Integration:} LLM application development, Vision-Language Models, embedding pipelines, retrieval-augmented generation (RAG), OCR + LLM document extraction, LLM-assisted decision support
+\textbf{AI \& ML Integration:} LLM applications, vision models, embeddings, retrieval-augmented generation (RAG), document verification, MCP servers
 
-\textbf{Development Practices:} Microservice Architecture, Event-Driven Messaging, REST API Design, CI/CD, Agile Development
+\textbf{Development Practices:} Microservice Architecture, Event-Driven Messaging, REST API Design, Automated Testing, CI/CD, Agile Development
 
 \textbf{Soft Skills:} Problem-solving and analytical thinking; collaboration and communication; adaptability and fast learning; leadership and mentoring.
 
@@ -135,7 +156,7 @@ Graduation Project: Modified and compared various Semi-Supervised Federated Lear
 
 \textbf{Board Member and AI Committee Head}
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt]
-    \item Founded and led the club's AI committee, organizing workshops and AI-focused initiatives, and presented academic research findings at university events.
+    \item Founded and led the club's AI committee, organized workshops, and presented research at university events.
 \end{itemize}
 
 \end{document}
