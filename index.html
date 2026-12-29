@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yasin Tarakçı — Software Developer &amp; AI/ML</title>
 <meta name="description" content="Yasin Tarakçı — Software Developer specializing in backend architecture and applied AI/ML. Open-source apps, experience, projects, and publications.">
-<meta name="theme-color" content="#f4ecd4">
+<meta name="theme-color" content="#ffb27d">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yasin Tarakçı — Software Developer & AI/ML">
@@ -20,73 +20,152 @@
 <meta name="twitter:image" content="https://ysntrkc.dev/assets/og-image.png">
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script>try{if(localStorage.theme==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script>try{if(localStorage.theme==='dark'){document.documentElement.dataset.theme='dark';document.querySelector('meta[name=theme-color]').content='#1d1b45'}}catch(e){}</script>
 </head>
 <body>
 
-<header class="nav">
-  <div class="nav-inner">
-    <a class="nav-brand" href="#top">YT</a>
-    <nav aria-label="Sections">
-      <a href="#open-source">Open source</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#publications">Publications</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
-      <svg class="icon-light" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      <svg class="icon-dark" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
-  </div>
-</header>
-
-<main id="top">
-
-  <section class="hero" id="about">
-    <div class="wrap">
+<div class="hero" id="top">
+  <div class="wrap">
+    <header class="top">
+      <nav aria-label="Sections">
+        <a href="#open-source">Apps</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </header>
+    <div class="intro">
       <h1>Yasin Tarakçı</h1>
-      <div class="hero-grid">
-        <p class="lede">
-          Software developer in İstanbul, specializing in backend architecture and microservices, and in
-          bringing AI/ML into production.
-        </p>
-        <div>
-          <p>
-            At <strong>MDP Group</strong> I lead the backend of an enterprise e&#8209;tendering platform, and contribute to
-            its AI features and frontend. I also work on AI services that use LLMs and vision models for customer
-            support and document verification. Alongside this, I am pursuing an MSc in Computer Engineering, with
-            research in computer vision and deep learning.
-          </p>
-          <p>
-            I build and run open-source apps end to end as well: APIs and servers, plus the web, desktop, and
-            Android clients that use them.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="cv/yasin_tarakci_cv.pdf" download>Download CV</a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          </div>
-        </div>
-      </div>
+      <p class="lede">Software developer in İstanbul, specializing in backend architecture and microservices, and in bringing AI/ML into production.</p>
     </div>
-  </section>
+  </div>
+
+    <svg class="scene" viewBox="0 0 1440 446" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of İstanbul: a mosque, the Galata Tower, a Bosphorus bridge and the sea">
+      <circle class="sun narrow-only" cx="745" cy="236" r="118"/>
+      <circle class="sun wide-only" cx="336" cy="236" r="118"/>
+      <path class="hills" d="M0 236 C120 190 230 214 350 196 C520 172 640 226 800 208 C960 188 1040 226 1180 206 C1290 192 1380 214 1440 200 V290 H0 Z"/>
+      <g class="mosque"><path d="M330 270 C400 226 480 214 590 214 C700 214 770 240 830 270 Z"/><path d="M544 148 A46 42.3 0 0 1 636 148 Z"/><rect x="588.8" y="92.7" width="2.4" height="14"/><rect x="540" y="146" width="100" height="14"/><path d="M500 174 A28 28 0 0 1 556 174 Z"/><path d="M624 174 A28 28 0 0 1 680 174 Z"/><rect x="498" y="160" width="184" height="62"/><path d="M494 162 A12 11 0 0 1 518 162 Z"/><path d="M518 162 A12 11 0 0 1 542 162 Z"/><path d="M638 162 A12 11 0 0 1 662 162 Z"/><path d="M662 162 A12 11 0 0 1 686 162 Z"/><rect x="474.5" y="72" width="7" height="150"/><path d="M474.0 72 L478 46 L482.0 72 Z"/><rect x="471.5" y="117" width="13" height="4"/><rect x="472.0" y="154" width="12" height="4"/><rect x="698.5" y="72" width="7" height="150"/><path d="M698.0 72 L702 46 L706.0 72 Z"/><rect x="695.5" y="117" width="13" height="4"/><rect x="696.0" y="154" width="12" height="4"/><rect x="453.0" y="110" width="6" height="178"/><path d="M452.5 110 L456 84 L459.5 110 Z"/><rect x="450.0" y="144" width="12" height="4"/><rect x="450.5" y="172" width="11" height="4"/><rect x="721.0" y="110" width="6" height="178"/><path d="M720.5 110 L724 84 L727.5 110 Z"/><rect x="718.0" y="144" width="12" height="4"/><rect x="718.5" y="172" width="11" height="4"/></g>
+      <g class="hills"><path d="M515 212 V192 A6 7 0 0 1 527 192 V212 Z"/><path d="M538 212 V192 A6 7 0 0 1 550 192 V212 Z"/><path d="M561 212 V192 A6 7 0 0 1 573 192 V212 Z"/><path d="M584 212 V192 A6 7 0 0 1 596 192 V212 Z"/><path d="M607 212 V192 A6 7 0 0 1 619 192 V212 Z"/><path d="M630 212 V192 A6 7 0 0 1 642 192 V212 Z"/><path d="M653 212 V192 A6 7 0 0 1 665 192 V212 Z"/></g>
+      <g class="bridge-lines"><path d="M1090 214 H1440" stroke-width="6"/><path d="M1090 205 Q1130 180 1160 92 Q1285 330 1410 92 Q1424 140 1440 165" stroke-width="3"/><path d="M1175 119 V214" stroke-width="1.4"/><path d="M1190 142 V214" stroke-width="1.4"/><path d="M1205 162 V214" stroke-width="1.4"/><path d="M1220 179 V214" stroke-width="1.4"/><path d="M1235 192 V214" stroke-width="1.4"/><path d="M1250 202 V214" stroke-width="1.4"/><path d="M1265 208 V214" stroke-width="1.4"/><path d="M1280 211 V214" stroke-width="1.4"/><path d="M1295 210 V214" stroke-width="1.4"/><path d="M1310 206 V214" stroke-width="1.4"/><path d="M1325 199 V214" stroke-width="1.4"/><path d="M1340 188 V214" stroke-width="1.4"/><path d="M1355 174 V214" stroke-width="1.4"/><path d="M1370 156 V214" stroke-width="1.4"/><path d="M1385 135 V214" stroke-width="1.4"/></g>
+      <g class="city"><rect x="1151" y="86" width="5" height="190"/><rect x="1164" y="86" width="5" height="190"/><rect x="1151" y="100" width="18" height="5"/><rect x="1151" y="150" width="18" height="5"/><rect x="1401" y="86" width="5" height="190"/><rect x="1414" y="86" width="5" height="190"/><rect x="1401" y="100" width="18" height="5"/><rect x="1401" y="150" width="18" height="5"/></g>
+      <g class="city"><rect x="0" y="226" width="45" height="84"/><rect x="45" y="201" width="33" height="109"/><path d="M43 201 L61.5 188 L80 201 Z"/><rect x="78" y="216" width="32" height="94"/><path d="M76 216 L94.0 203 L112 216 Z"/><rect x="110" y="234" width="30" height="76"/><path d="M108 234 L125.0 221 L142 234 Z"/><rect x="140" y="224" width="31" height="86"/><path d="M138 224 L155.5 211 L173 224 Z"/><rect x="171" y="218" width="32" height="92"/><path d="M169 218 L187.0 205 L205 218 Z"/><rect x="203" y="204" width="35" height="106"/><path d="M201 204 L220.5 191 L240 204 Z"/><rect x="238" y="212" width="31" height="98"/><path d="M236 212 L253.5 199 L271 212 Z"/><rect x="269" y="216" width="43" height="94"/><path d="M267 216 L290.5 203 L314 216 Z"/><rect x="312" y="210" width="37" height="100"/><path d="M310 210 L330.5 197 L351 210 Z"/><rect x="800" y="221" width="27" height="89"/><rect x="827" y="225" width="45" height="85"/><rect x="872" y="208" width="28" height="102"/><path d="M870 208 L886.0 195 L902 208 Z"/><rect x="900" y="243" width="27" height="67"/><rect x="927" y="246" width="38" height="64"/><path d="M925 246 L946.0 233 L967 246 Z"/><rect x="965" y="222" width="40" height="88"/><path d="M963 222 L985.0 209 L1007 222 Z"/><rect x="1005" y="240" width="32" height="70"/><rect x="1037" y="242" width="39" height="68"/><path d="M1035 242 L1056.5 229 L1078 242 Z"/><rect x="1076" y="230" width="39" height="80"/><path d="M1074 230 L1095.5 217 L1117 230 Z"/><rect x="905" y="120" width="50" height="150"/><rect x="899" y="112" width="62" height="10"/><rect x="908" y="90" width="44" height="24"/><path d="M901 91 L930 34 L959 91 Z"/><rect x="929" y="18" width="2" height="18"/></g>
+      <g class="city-light"><rect x="20" y="253" width="5" height="7"/><rect x="33" y="253" width="5" height="7"/><rect x="52" y="211" width="5" height="7"/><rect x="65" y="211" width="5" height="7"/><rect x="65" y="228" width="5" height="7"/><rect x="52" y="245" width="5" height="7"/><rect x="65" y="245" width="5" height="7"/><rect x="85" y="243" width="5" height="7"/><rect x="85" y="260" width="5" height="7"/><rect x="130" y="244" width="5" height="7"/><rect x="117" y="261" width="5" height="7"/><rect x="147" y="234" width="5" height="7"/><rect x="160" y="251" width="5" height="7"/><rect x="178" y="228" width="5" height="7"/><rect x="191" y="228" width="5" height="7"/><rect x="178" y="245" width="5" height="7"/><rect x="191" y="245" width="5" height="7"/><rect x="210" y="231" width="5" height="7"/><rect x="223" y="231" width="5" height="7"/><rect x="210" y="248" width="5" height="7"/><rect x="245" y="222" width="5" height="7"/><rect x="258" y="222" width="5" height="7"/><rect x="245" y="256" width="5" height="7"/><rect x="258" y="256" width="5" height="7"/><rect x="289" y="226" width="5" height="7"/><rect x="302" y="226" width="5" height="7"/><rect x="276" y="243" width="5" height="7"/><rect x="302" y="243" width="5" height="7"/><rect x="319" y="237" width="5" height="7"/><rect x="807" y="231" width="5" height="7"/><rect x="807" y="248" width="5" height="7"/><rect x="834" y="235" width="5" height="7"/><rect x="834" y="252" width="5" height="7"/><rect x="847" y="252" width="5" height="7"/><rect x="860" y="252" width="5" height="7"/><rect x="879" y="252" width="5" height="7"/><rect x="985" y="249" width="5" height="7"/><rect x="1025" y="250" width="5" height="7"/><rect x="1044" y="252" width="5" height="7"/><rect x="1057" y="252" width="5" height="7"/><rect x="1083" y="257" width="5" height="7"/><path d="M914 144 V136 A4 4 0 0 1 922 136 V144 Z"/><path d="M926 144 V136 A4 4 0 0 1 934 136 V144 Z"/><path d="M938 144 V136 A4 4 0 0 1 946 136 V144 Z"/><path d="M914 176 V168 A4 4 0 0 1 922 168 V176 Z"/><path d="M926 176 V168 A4 4 0 0 1 934 168 V176 Z"/><path d="M938 176 V168 A4 4 0 0 1 946 168 V176 Z"/><path d="M914 208 V200 A4 4 0 0 1 922 200 V208 Z"/><path d="M926 208 V200 A4 4 0 0 1 934 200 V208 Z"/><path d="M938 208 V200 A4 4 0 0 1 946 200 V208 Z"/><rect x="913" y="96" width="5" height="11"/><rect x="922" y="96" width="5" height="11"/><rect x="931" y="96" width="5" height="11"/><rect x="940" y="96" width="5" height="11"/></g>
+      <rect class="sea" y="268" width="1440" height="178"/>
+      <g class="wave"><rect x="999" y="290" width="66" height="3" rx="1.5"/><rect x="981" y="290" width="61" height="3" rx="1.5"/><rect x="596" y="290" width="86" height="3" rx="1.5"/><rect x="826" y="290" width="44" height="3" rx="1.5"/><rect x="230" y="290" width="74" height="3" rx="1.5"/><rect x="1089" y="299" width="48" height="3" rx="1.5"/><rect x="1284" y="299" width="89" height="3" rx="1.5"/><rect x="693" y="299" width="49" height="3" rx="1.5"/><rect x="182" y="299" width="88" height="3" rx="1.5"/><rect x="557" y="299" width="90" height="3" rx="1.5"/><rect x="739" y="308" width="34" height="3" rx="1.5"/><rect x="728" y="308" width="30" height="3" rx="1.5"/><rect x="626" y="308" width="72" height="3" rx="1.5"/><rect x="1145" y="308" width="61" height="3" rx="1.5"/><rect x="994" y="308" width="59" height="3" rx="1.5"/><rect x="601" y="317" width="69" height="3" rx="1.5"/><rect x="1330" y="317" width="48" height="3" rx="1.5"/><rect x="1189" y="317" width="27" height="3" rx="1.5"/><rect x="971" y="317" width="58" height="3" rx="1.5"/><rect x="667" y="317" width="61" height="3" rx="1.5"/><rect x="948" y="326" width="62" height="3" rx="1.5"/><rect x="1024" y="326" width="71" height="3" rx="1.5"/><rect x="712" y="326" width="61" height="3" rx="1.5"/><rect x="1319" y="326" width="70" height="3" rx="1.5"/><rect x="836" y="326" width="70" height="3" rx="1.5"/><rect x="353" y="335" width="83" height="3" rx="1.5"/><rect x="746" y="335" width="68" height="3" rx="1.5"/><rect x="1061" y="335" width="44" height="3" rx="1.5"/><rect x="1084" y="335" width="47" height="3" rx="1.5"/><rect x="406" y="335" width="72" height="3" rx="1.5"/><rect x="977" y="344" width="62" height="3" rx="1.5"/><rect x="161" y="344" width="79" height="3" rx="1.5"/><rect x="351" y="344" width="79" height="3" rx="1.5"/><rect x="619" y="344" width="60" height="3" rx="1.5"/><rect x="56" y="344" width="51" height="3" rx="1.5"/><rect x="327" y="353" width="82" height="3" rx="1.5"/><rect x="1278" y="353" width="49" height="3" rx="1.5"/><rect x="448" y="353" width="49" height="3" rx="1.5"/><rect x="1292" y="353" width="31" height="3" rx="1.5"/><rect x="965" y="353" width="54" height="3" rx="1.5"/><rect x="339" y="362" width="32" height="3" rx="1.5"/><rect x="273" y="362" width="40" height="3" rx="1.5"/><rect x="649" y="362" width="49" height="3" rx="1.5"/><rect x="988" y="362" width="50" height="3" rx="1.5"/><rect x="1122" y="362" width="30" height="3" rx="1.5"/><rect x="850" y="371" width="85" height="3" rx="1.5"/><rect x="719" y="371" width="74" height="3" rx="1.5"/><rect x="1356" y="371" width="35" height="3" rx="1.5"/><rect x="1208" y="371" width="52" height="3" rx="1.5"/><rect x="487" y="371" width="73" height="3" rx="1.5"/></g>
+      <g class="glint wide-only"><rect x="236" y="282" width="200" height="5" rx="2.5"/><rect x="258" y="295" width="156" height="5" rx="2.5"/><rect x="248" y="308" width="176" height="5" rx="2.5"/><rect x="276" y="321" width="120" height="5" rx="2.5"/><rect x="266" y="334" width="140" height="5" rx="2.5"/><rect x="294" y="347" width="84" height="5" rx="2.5"/><rect x="284" y="360" width="104" height="5" rx="2.5"/><rect x="307" y="373" width="58" height="5" rx="2.5"/><rect x="301" y="386" width="70" height="5" rx="2.5"/><rect x="319" y="399" width="34" height="5" rx="2.5"/></g>
+      <g class="wave"><rect x="464" y="380" width="77" height="3" rx="1.5"/><rect x="768" y="380" width="46" height="3" rx="1.5"/><rect x="395" y="380" width="35" height="3" rx="1.5"/><rect x="174" y="380" width="47" height="3" rx="1.5"/><rect x="506" y="380" width="94" height="3" rx="1.5"/><rect x="428" y="391" width="81" height="3" rx="1.5"/><rect x="1314" y="391" width="33" height="3" rx="1.5"/><rect x="940" y="391" width="92" height="3" rx="1.5"/><rect x="928" y="391" width="79" height="3" rx="1.5"/><rect x="1013" y="391" width="103" height="3" rx="1.5"/><rect x="393" y="402" width="81" height="3" rx="1.5"/><rect x="183" y="402" width="92" height="3" rx="1.5"/><rect x="479" y="402" width="32" height="3" rx="1.5"/><rect x="546" y="402" width="96" height="3" rx="1.5"/><rect x="834" y="402" width="90" height="3" rx="1.5"/><rect x="776" y="413" width="44" height="3" rx="1.5"/><rect x="1357" y="413" width="63" height="3" rx="1.5"/><rect x="198" y="413" width="38" height="3" rx="1.5"/><rect x="791" y="413" width="109" height="3" rx="1.5"/><rect x="772" y="413" width="43" height="3" rx="1.5"/><rect x="1353" y="424" width="37" height="3" rx="1.5"/><rect x="693" y="424" width="60" height="3" rx="1.5"/><rect x="176" y="424" width="93" height="3" rx="1.5"/><rect x="1330" y="424" width="96" height="3" rx="1.5"/><rect x="425" y="424" width="104" height="3" rx="1.5"/><rect x="291" y="435" width="107" height="3" rx="1.5"/><rect x="131" y="435" width="99" height="3" rx="1.5"/><rect x="76" y="435" width="92" height="3" rx="1.5"/><rect x="397" y="435" width="48" height="3" rx="1.5"/><rect x="1185" y="435" width="88" height="3" rx="1.5"/></g>
+      <g class="gull"><g transform="translate(180 120) rotate(-6) scale(1.1)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g><g transform="translate(236 96) rotate(8) scale(0.75)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g><g transform="translate(1060 70) rotate(5) scale(0.8)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g><g transform="translate(130 160) rotate(0) scale(0.6)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g></g>
+    </svg>
+
+  <div class="ferry">
+    <div class="ferry-body">
+        <svg viewBox="-12 -56 660 276" aria-hidden="true">
+          <g class="smoke"><circle cx="262" cy="-34" r="9"/><circle cx="244" cy="-41" r="11"/><circle cx="221" cy="-43" r="8"/><circle cx="203" cy="-47" r="5"/></g>
+          <g class="gull"><g transform="translate(66 28) rotate(-8) scale(0.95)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g><g transform="translate(18 52) rotate(10) scale(0.7)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g><g transform="translate(108 4) rotate(-4) scale(0.6)"><path d="M-20 -7 C-13 -13 -5 -9 0 0 C5 -9 13 -13 20 -7 C13 -8 7 -4 3 3 C1 5 -1 5 -3 3 C-7 -4 -13 -8 -20 -7 Z"/></g></g>
+          <g><path d="M30 142 V86" stroke="#6b4a3a" stroke-width="2.6"/><path d="M30 88 C22 84 14 92 -2 87 V108 C14 113 22 105 30 109 Z" fill="#e30a17"/><path d="M19.5 93.6 A5.3 5.3 0 1 0 19.5 102.4 A4.3 4.3 0 1 1 19.5 93.6 Z" fill="#fff" transform="rotate(180 17 98)"/><circle cx="9.8" cy="98" r="1.7" fill="#fff"/></g>
+          <path d="M452 14 V-34 M440 -20 H464" stroke="#6b4a3a" stroke-width="2.6" fill="none"/>
+          <path d="M452 -33 L540 78 M452 -33 L312 -6" stroke="#6b4a3a" stroke-width=".9" opacity=".7" fill="none"/>
+          <path d="M256 40 L263 -20 H311 L308 40 Z" fill="#f7bd2b"/>
+          <path d="M296 40 L300 -20 H311 L308 40 Z" fill="#dd9a14"/>
+          <path d="M262 -12 L263 -24 Q287 -29 311 -24 L311 -12 Q287 -17 262 -12 Z" fill="#17131f"/>
+          <g fill="none" stroke="#17131f" stroke-width="2.6" stroke-linecap="round"><path d="M282 1 V22 M276 6 H288 M273 14 Q274 23 282 23 Q290 23 291 14"/><circle cx="282" cy="-2" r="2.6"/></g>
+          <g><path d="M340 30 H392 Q388 42 378 42 H354 Q344 42 340 30 Z" fill="#fff" class="cabin"/><path d="M340 30 Q366 18 392 30 Z" fill="#ff5b1a"/><path d="M348 42 V24 M384 42 V24" stroke="#6b4a3a" stroke-width="2"/></g>
+          <path class="cabin" d="M408 40 V14 H478 Q486 14 488 22 L492 40 Z"/>
+          <path class="roof" d="M400 8 H484 Q492 9 495 15 H400 Z"/>
+          <path class="window" d="M414 20 H428 V33 H414 Z M432 20 H446 V33 H432 Z M450 20 H464 V33 H450 Z M468 20 H479 L483 33 H468 Z"/>
+          <path d="M61 82 V67 A5 5 0 0 1 71 67 V82 Z" fill="#2f6db3"/>
+          <circle cx="66" cy="58" r="4.6" fill="#e9b48f"/>
+          <path d="M61.2 58 A4.8 4.8 0 0 1 70.8 58 Q66 55 61.2 58 Z" fill="#2a1b2e"/>
+          <path d="M79 82 V67 A5 5 0 0 1 89 67 V82 Z" fill="#f3c623"/>
+          <path d="M80 66 L70 52" stroke="#f3c623" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="68" cy="48" r="3.4" fill="none" stroke="#b5642c" stroke-width="2.2"/>
+          <circle cx="84" cy="58" r="4.6" fill="#e9b48f"/>
+          <path d="M79.2 58 A4.8 4.8 0 0 1 88.8 58 Q84 55 79.2 58 Z" fill="#2a1b2e"/>
+          <path d="M107 82 V67 A5 5 0 0 1 117 67 V82 Z" fill="#d9483b"/>
+          <circle cx="112" cy="58" r="4.6" fill="#e9b48f"/>
+          <path d="M107.2 58 A4.8 4.8 0 0 1 116.8 58 Q112 55 107.2 58 Z" fill="#6b3b1f"/>
+          <path d="M517 82 V67 A5 5 0 0 1 527 67 V82 Z" fill="#3d8f6d"/>
+          <circle cx="522" cy="58" r="4.6" fill="#e9b48f"/>
+          <path d="M517.2 58 A4.8 4.8 0 0 1 526.8 58 Q522 55 517.2 58 Z" fill="#2a1b2e"/>
+          <path d="M533 82 V67 A5 5 0 0 1 543 67 V82 Z" fill="#8a5cc4"/>
+          <circle cx="538" cy="58" r="4.6" fill="#e9b48f"/>
+          <path d="M533.2 58 A4.8 4.8 0 0 1 542.8 58 Q538 55 533.2 58 Z" fill="#1c1420"/>
+          <path class="cabin" d="M142 82 V46 H498 Q505 46 506 54 L510 82 Z"/>
+          <path class="wood" d="M142 74 H509 L510 82 H142 Z"/>
+          <rect class="window" x="152.0" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="172.7" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="193.4" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="214.1" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="234.8" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="255.4" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="276.1" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="296.8" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="317.5" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="338.2" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="358.9" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="379.6" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="400.2" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="420.9" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="441.6" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="462.3" y="52" width="13" height="15" rx="2.5"/>
+          <rect class="window" x="483.0" y="52" width="13" height="15" rx="2.5"/>
+          <path class="roof" d="M128 40 H506 Q514 41 516 48 H128 Z"/>
+          <path d="M50 82 V44 M96 82 V44 M134 82 V44" class="post"/>
+          <path d="M40 44 H140 V38 H48 Q42 39 40 44 Z" fill="#ff5b1a"/>
+          <path d="M40 44 h10 q-5 7 -10 0 M50 44 h10 q-5 7 -10 0 M60 44 h10 q-5 7 -10 0 M70 44 h10 q-5 7 -10 0 M80 44 h10 q-5 7 -10 0 M90 44 h10 q-5 7 -10 0 M100 44 h10 q-5 7 -10 0 M110 44 h10 q-5 7 -10 0 M120 44 h10 q-5 7 -10 0" fill="#ff5b1a"/>
+          <path class="rail" d="M42 65 H142 M42 73.5 H142 M42.0 65 V82 M53.1 65 V82 M64.2 65 V82 M75.3 65 V82 M86.4 65 V82 M97.6 65 V82 M108.7 65 V82 M119.8 65 V82 M130.9 65 V82 M142.0 65 V82"/>
+          <path class="rail" d="M511 65 H562 M511 73.5 H562 M511.0 65 V82 M523.8 65 V82 M536.5 65 V82 M549.2 65 V82 M562.0 65 V82"/>
+          <path class="cabin" d="M46 142 V88 H548 Q560 88 563 100 L571 148 H46 Z"/>
+          <path class="roof" d="M36 82 H562 Q572 83 575 90 H36 Z"/>
+          <rect class="window" x="60.0" y="100" width="14" height="22" rx="2.5"/>
+          <rect class="window" x="82.7" y="100" width="14" height="22" rx="2.5"/>
+          <rect class="window" x="105.3" y="100" width="14" height="22" rx="2.5"/>
+          <rect class="window" x="128.0" y="100" width="14" height="22" rx="2.5"/>
+          <rect class="window" x="498.0" y="100" width="14" height="22" rx="2.5"/>
+          <rect class="window" x="518.0" y="100" width="14" height="22" rx="2.5"/>
+          <rect class="window" x="538.0" y="100" width="14" height="22" rx="2.5"/>
+          <path class="wood" d="M46 132 H568 L571 148 H46 Z"/>
+          <path class="hull" d="M16 134 C120 144 470 146 552 138 C586 134 612 126 638 114 C628 148 606 178 588 204 H62 C36 194 20 168 16 134 Z"/>
+          <path d="M19 146 C120 155 470 157 552 149 C584 146 608 139 632 129" fill="none" stroke="#f7bd2b" stroke-width="2.4"/>
+          <path d="M39 186 H600 Q594 196 588 204 H62 Q48 199 39 186 Z" fill="#c8362b"/>
+          <path d="M592 143 q5 -1 5 5 l-2 9 m-6 -3 q5 8 11 1" stroke="#f1ead8" stroke-width="2.2" fill="none"/>
+        </svg>
+      <nav aria-label="Open-source apps">
+          <a href="#reprise"><img src="assets/projects/reprise-icon.svg" width="48" height="48" alt=""><span>Reprise</span></a>
+          <a href="#focusflow"><img src="assets/projects/focusflow-icon.svg" width="48" height="48" alt=""><span>FocusFlow</span></a>
+          <a href="#breaksmith"><img src="assets/projects/breaksmith-icon.svg" width="48" height="48" alt=""><span>Breaksmith</span></a>
+          <a href="#trackback"><img src="assets/projects/trackback-icon.svg" width="48" height="48" alt=""><span>TrackBack</span></a>
+      </nav>
+    </div>
+      <svg class="ferry-foam" viewBox="-12 -56 660 276" aria-hidden="true">
+        <path class="foam" d="M-12 204 Q6 194 30 199 Q48 190 70 198 Q96 192 118 199 Q150 194 178 200 Q214 195 246 200 Q290 196 330 200 Q376 195 414 200 Q456 195 492 199 Q528 194 556 197 Q576 185 598 189 Q616 197 648 204 Q600 212 520 209 H70 Q20 212 -12 204 Z"/>
+        <path class="wave" d="M-12 214 H120 V217 H-12 Z M190 215 H400 V218 H190 Z M470 214 H610 V217 H470 Z"/>
+      </svg>
+  </div>
+</div>
+
+<main>
 
   <section id="open-source">
     <div class="wrap">
       <h2>Open source</h2>
       <div class="apps">
-        <article class="app app-reprise">
-          <div class="app-shot">
-            <img src="assets/projects/reprise-session.webp" width="540" height="1200" alt="Reprise on Android during a workout: the current exercise, the plates to load, and its sets">
-            <img src="assets/projects/reprise-stats.webp" width="540" height="1200" alt="Reprise on Android: estimated one-rep max for an exercise over fourteen sessions">
+        <article class="app" id="reprise">
+          <div class="shot shot-tall">
+            <img class="for-light" src="assets/projects/reprise-light.webp" width="560" height="1214" alt="Reprise during a bench press session: the plates to load, and the next set to log, in the light theme" loading="lazy">
+            <img class="for-dark" src="assets/projects/reprise-dark.webp" width="560" height="1214" alt="Reprise during a bench press session: the plates to load, and the next set to log, in the dark theme" loading="lazy">
           </div>
           <div class="app-body">
-            <h3><img src="assets/projects/reprise-icon.svg" width="32" height="32" alt="">Reprise</h3>
-            <p>Offline-first workout log for the gym floor: sessions are saved on the device first and synced later, and conflicting edits are shown side by side instead of silently overwritten. An MCP server lets AI assistants work with the training data through scoped access.</p>
+            <h3>Reprise</h3>
+            <p class="muted">Offline-first workout log for the gym floor: sessions are saved on the device first and synced later, and conflicting edits are shown side by side instead of silently overwritten. An MCP server lets AI assistants work with the training data through scoped access.</p>
             <p class="tech">Java, Spring Boot, PostgreSQL, React, TypeScript, Kotlin, MCP</p>
             <p class="links">
               <a href="https://reprise.fyi" target="_blank" rel="noopener" aria-label="Reprise: Website">Website</a>
@@ -94,13 +173,14 @@
             </p>
           </div>
         </article>
-        <article class="app app-focusflow">
-          <div class="app-shot">
-            <img src="assets/projects/focusflow.webp" width="1320" height="912" alt="FocusFlow web app with sample data: the Today plan with a &ldquo;where you left off&rdquo; note and a running focus timer">
+        <article class="app" id="focusflow">
+          <div class="shot">
+            <img class="for-light" src="assets/projects/focusflow-light.webp" width="1320" height="825" alt="FocusFlow&rsquo;s Today page with a running focus timer, in the light theme" loading="lazy">
+            <img class="for-dark" src="assets/projects/focusflow-dark.webp" width="1320" height="825" alt="FocusFlow&rsquo;s Today page with a running focus timer, in the dark theme" loading="lazy">
           </div>
           <div class="app-body">
-            <h3><img src="assets/projects/focusflow-icon.svg" width="32" height="32" alt="">FocusFlow</h3>
-            <p>Focus timer and planner for sustained work: one timer across web, desktop, and Android, with &ldquo;where I left off&rdquo; notes, daily planning, and weekly summaries.</p>
+            <h3>FocusFlow</h3>
+            <p class="muted">Focus timer and planner for sustained work: one timer across web, desktop, and Android, with &ldquo;where I left off&rdquo; notes, daily planning, and weekly summaries.</p>
             <p class="tech">Java, Spring Boot, PostgreSQL, React, TypeScript, Tauri, Kotlin Multiplatform</p>
             <p class="links">
               <a href="https://focusflow.ysntrkc.dev" target="_blank" rel="noopener" aria-label="FocusFlow: Web app">Web app</a>
@@ -108,13 +188,14 @@
             </p>
           </div>
         </article>
-        <article class="app app-breaksmith">
-          <div class="app-shot">
-            <img src="assets/projects/breaksmith.webp" width="1320" height="1051" alt="Breaksmith preferences: a timeline of short and long breaks with their settings" loading="lazy">
+        <article class="app" id="breaksmith">
+          <div class="shot">
+            <img class="for-light" src="assets/projects/breaksmith-light.webp" width="1320" height="1051" alt="Breaksmith&rsquo;s schedule settings for mini and long breaks, in the light theme" loading="lazy">
+            <img class="for-dark" src="assets/projects/breaksmith-dark.webp" width="1320" height="1051" alt="Breaksmith&rsquo;s schedule settings for mini and long breaks, in the dark theme" loading="lazy">
           </div>
           <div class="app-body">
-            <h3><img src="assets/projects/breaksmith-icon.svg" width="32" height="32" alt="">Breaksmith</h3>
-            <p>Break reminder for Windows and macOS, based on Stretchly and rewritten from Electron to Rust. Adds finer control over when breaks come, how long they last, and which monitor shows them.</p>
+            <h3>Breaksmith</h3>
+            <p class="muted">Break reminder for Windows and macOS, based on Stretchly and rewritten from Electron to Rust. Adds finer control over when breaks come, how long they last, and which monitor shows them.</p>
             <p class="tech">Rust, Tauri, JavaScript</p>
             <p class="links">
               <a href="https://github.com/ysntrkc/breaksmith/releases/latest" target="_blank" rel="noopener" aria-label="Breaksmith: Download">Download</a>
@@ -122,13 +203,14 @@
             </p>
           </div>
         </article>
-        <article class="app app-trackback">
-          <div class="app-shot">
-            <img src="assets/projects/trackback.webp" width="1100" height="1245" alt="TrackBack with made-up data: a listening summary and the most played tracks" loading="lazy">
+        <article class="app" id="trackback">
+          <div class="shot shot-tall">
+            <img class="for-light" src="assets/projects/trackback-light.webp" width="800" height="1309" alt="TrackBack&rsquo;s summary of a made-up listening history, in the light theme" loading="lazy">
+            <img class="for-dark" src="assets/projects/trackback-dark.webp" width="800" height="1309" alt="TrackBack&rsquo;s summary of a made-up listening history, in the dark theme" loading="lazy">
           </div>
           <div class="app-body">
-            <h3><img src="assets/projects/trackback-icon.svg" width="32" height="32" alt="">TrackBack</h3>
-            <p>Spotify listening insights: what is playing now, recent plays, and top tracks and artists. It also reads your Spotify data export entirely in the browser, without uploading it.</p>
+            <h3>TrackBack</h3>
+            <p class="muted">Spotify listening insights: what is playing now, recent plays, and top tracks and artists. It also reads your Spotify data export entirely in the browser, without uploading it.</p>
             <p class="tech">Python, FastAPI, React, JavaScript</p>
             <p class="links">
               <a href="https://trackback.ysntrkc.dev" target="_blank" rel="noopener" aria-label="TrackBack: Web app">Web app</a>
@@ -140,153 +222,107 @@
     </div>
   </section>
 
-  <section id="experience">
+  <section class="soft" id="experience">
     <div class="wrap">
-      <h2>Experience</h2>
-
-      <article class="role">
-        <div class="role-head">
-          <p class="role-date">Sep 2022 &ndash; Present</p>
-          <p>İstanbul</p>
-        </div>
-        <div class="role-body">
-          <h3>Software Developer</h3>
-          <p class="role-org">MDP Group</p>
-          <h4>Enterprise e-tendering platform</h4>
-          <p class="tech">Node.js, Express, SQL Server, Redis, RabbitMQ, Socket.IO, SAP, React</p>
-          <ul>
-            <li>Lead the backend of the platform for Şölen and a second enterprise customer, and also work on its AI features and React frontend. It supports five tender types, including live auctions.</li>
-            <li>Built real-time bidding with Socket.IO and Redis, so participants see price and ranking changes as they happen.</li>
-            <li>Built a bid evaluation engine that scores suppliers on price, delivery, quality, and compliance, and shows buyers how each score was calculated.</li>
-            <li>Automated tender creation from SAP purchase requisitions, and sent the results back to SAP as purchase orders and contracts.</li>
-            <li>Developed tender screens in React for both customers, and integrated AI negotiation and chat assistant services, built by other developers, into the platform.</li>
-          </ul>
-          <h4>JetSRM, a supplier relationship management product</h4>
-          <p class="tech">Node.js, Express, SQL Server, RabbitMQ, SAP, React</p>
-          <ul>
-            <li>Developed core modules of a product used by companies such as Köksan and Fraport TAV, as part of a larger team.</li>
-            <li>Built its supplier evaluation with configurable criteria, surveys, and score history, and a reporting module in which administrators create report pages from SAP data without code changes.</li>
-          </ul>
-          <h4>AI services</h4>
-          <p class="tech">Python, FastAPI, PostgreSQL, pgvector, Azure AI Foundry, Docker</p>
-          <ul>
-            <li>Designed and built a RAG service that finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources. It runs on local open-source models or on Azure.</li>
-            <li>Improved its answers by describing screenshots with a vision model, reranking search results, and holding back suggestions with low confidence.</li>
-            <li>Extended an AI document verification service with new rules, and connected it to the supplier portal and SAP.</li>
-          </ul>
-          <h4>Other enterprise products</h4>
-          <ul>
-            <li>Developed 90% of the backend of five core applications in a major B2B project, used by over 1,500 employees.</li>
-            <li>Contributed features to oneri.io, the company's flagship continuous improvement product, over three years, and built integrations that import employee data from customer systems.</li>
-            <li>Set up CI/CD with Jenkins and Docker, reducing downtime and increasing operational efficiency by 65%.</li>
-            <li>Working on a B2B human resources application built as microservices with Java and Spring Boot.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <div class="role-head">
-          <p class="role-date">Jun &ndash; Aug 2022</p>
-          <p>İstanbul</p>
-        </div>
-        <div class="role-body">
-          <h3>Data Science Intern</h3>
-          <p class="role-org">Xometry Türkiye (formerly Tridi)</p>
-        <ul>
-          <li>Designed a Python-based dashboard delivering order-count and cash-flow insights, reducing reporting time by 75%.</li>
-          <li>Researched and implemented an unsupervised point-cloud clustering algorithm automating part classification previously handled manually.</li>
-        </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <div class="role-head">
-          <p class="role-date">Apr 2022 &ndash; Jul 2023</p>
-          <p>İstanbul</p>
-        </div>
-        <div class="role-body">
-          <h3>Undergraduate Research Assistant</h3>
-          <p class="role-org">TÜBİTAK</p>
-        <ul>
-          <li>Conducted research on Federated Averaging and Semi-Supervised Federated Learning for medical-data settings.</li>
-          <li>Implemented and benchmarked three Semi-Supervised Federated Learning variants against Supervised FedAvg baselines, improving accuracy under limited-label conditions.</li>
-        </ul>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="wrap">
-      <h2>Work &amp; research projects</h2>
-      <div class="grid">
-        <article class="item">
-          <h3>Enterprise e-tendering platform</h3>
-          <p>Turns SAP purchase requisitions into tenders, collects supplier bids in five tender types including live auctions, and writes the results back to SAP. Used by Şölen and a second enterprise customer. I lead the backend and also work on the AI side (explainable bid scoring, AI negotiation and chat assistant integration) and the React frontend.</p>
-        </article>
-        <article class="item">
-          <h3>JetSRM</h3>
-          <p>Supplier relationship management product used by companies such as Köksan and Fraport TAV. As part of a larger team, I developed core modules, including supplier evaluation with score history and report pages that administrators create without code changes.</p>
-        </article>
-        <article class="item">
-          <h3>Support ticket recommendation with LLMs</h3>
-          <p>Finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources. I designed and built it, including screenshot descriptions from a vision model, vector search, reranking, and holding back suggestions with low confidence.</p>
-        </article>
-        <article class="item">
-          <h3>AI document verification</h3>
-          <p>Service that classifies supplier documents, extracts their data, and checks it against the application. I added the rules for sole proprietors (identity, barcode, signature, and document age) and the Node.js integration with the supplier portal and SAP.</p>
-        </article>
-        <article class="item">
-          <h3>oneri.io</h3>
-          <p>Continuous improvement product for employee suggestions, kaizen, near-miss reports, 5S, and audits. I contributed features over three years and built the integrations that bring in employee data from customer systems.</p>
-        </article>
-        <article class="item">
-          <h3>H&amp;E &rarr; IHC image generation (MSc Thesis)</h3>
-          <p>Generative deep learning pipeline translating H&amp;E-stained breast cancer histopathology images into virtual IHC stains, with a wavelet-based loss function for improved staining fidelity.</p>
-        </article>
+      <div class="section-head">
+        <h2>Experience</h2>
+        <p>Software Developer, MDP Group, <span class="nowrap">Sep 2022 &ndash; Present</span></p>
       </div>
-    </div>
-  </section>
-
-  <section id="publications">
-    <div class="wrap">
-      <h2>Publications</h2>
-      <p class="pub">
-        Y. Tarakçı and G. Bilgin, &ldquo;Wavelet-Based Loss Function Approach for Synthetic IHC Generation from
-        H&amp;E in Breast Cancer Histopathology Images,&rdquo; in <em>2026 34th Signal Processing and Communications
-        Applications Conference (SIU)</em>, 2026, pp. 1&ndash;4.
-        <a href="https://doi.org/10.1109/SIU71813.2026.11636639" target="_blank" rel="noopener">doi:10.1109/SIU71813.2026.11636639</a>
-      </p>
+      <!-- Empty anchors keep links to the sections of the previous design working. -->
+      <span id="about"></span>
+      <p class="about">At <strong>MDP Group</strong> I lead the backend of an enterprise e&#8209;tendering platform, and contribute to its AI features and frontend. I also work on AI services that use LLMs and vision models for customer support and document verification. Alongside this, I am pursuing an MSc in Computer Engineering, with research in computer vision and deep learning.</p>
+      <span id="projects"></span>
+      <div class="work">
+        <div>
+          <div>
+            <h3>Enterprise e&#8209;tendering platform</h3>
+            <p class="tech">Node.js, Express, SQL Server, Redis, RabbitMQ, Socket.IO, SAP, React</p>
+            <ul>
+              <li>Lead the backend of the platform for Şölen and a second enterprise customer, and also work on its AI features and React frontend. It supports five tender types, including live auctions.</li>
+              <li>Built real-time bidding with Socket.IO and Redis, so participants see price and ranking changes as they happen.</li>
+              <li>Built a bid evaluation engine that scores suppliers on price, delivery, quality, and compliance, and shows buyers how each score was calculated.</li>
+              <li>Automated tender creation from SAP purchase requisitions, and sent the results back to SAP as purchase orders and contracts.</li>
+              <li>Developed tender screens in React for both customers, and integrated AI negotiation and chat assistant services, built by other developers, into the platform.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>JetSRM, a supplier relationship management product</h3>
+            <p class="tech">Node.js, Express, SQL Server, RabbitMQ, SAP, React</p>
+            <ul>
+              <li>Developed core modules of a product used by companies such as Köksan and Fraport TAV, as part of a larger team.</li>
+              <li>Built its supplier evaluation with configurable criteria, surveys, and score history, and a reporting module in which administrators create report pages from SAP data without code changes.</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div>
+            <h3>AI services</h3>
+            <p class="tech">Python, FastAPI, PostgreSQL, pgvector, Azure AI Foundry, Docker</p>
+            <ul>
+              <li>Designed and built a RAG service that finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources. It runs on local open-source models or on Azure.</li>
+              <li>Improved its answers by describing screenshots with a vision model, reranking search results, and holding back suggestions with low confidence.</li>
+              <li>Extended an AI document verification service with rules for sole proprietors (identity, barcode, signature, and document age), and connected it to the supplier portal and SAP.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Other enterprise products</h3>
+            <ul>
+              <li>Developed 90% of the backend of five core applications in a major B2B project, used by over 1,500 employees.</li>
+              <li>Contributed features over three years to oneri.io, the company's flagship continuous improvement product for employee suggestions, kaizen, near-miss reports, 5S, and audits, and built integrations that import employee data from customer systems.</li>
+              <li>Set up CI/CD with Jenkins and Docker, reducing downtime and increasing operational efficiency by 65%.</li>
+              <li>Working on a B2B human resources application built as microservices with Java and Spring Boot.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="education">
     <div class="wrap">
-      <h2>Education</h2>
-
-      <article class="role">
-        <div class="role-head">
-          <p class="role-date">Feb 2025 &ndash; Present</p>
-          <p>İstanbul</p>
+      <h2>Before that</h2>
+      <div class="before">
+        <div>
+          <h3>Data Science Intern</h3>
+          <p>Xometry Türkiye (formerly Tridi), <span class="nowrap">Jun &ndash; Aug 2022</span></p>
+          <ul>
+            <li>Designed a Python-based dashboard delivering order-count and cash-flow insights, reducing reporting time by 75%.</li>
+            <li>Researched and implemented an unsupervised point-cloud clustering algorithm automating part classification previously handled manually.</li>
+          </ul>
         </div>
-        <div class="role-body">
-          <h3>MSc, Computer Engineering</h3>
-          <p class="role-org">Yıldız Technical University</p>
-        <p>GPA: 4.0/4.0. Research focus: computer vision, deep learning, and image-to-image generation; thesis on generating Immunohistochemistry (IHC) images from H&amp;E stained breast cancer slides.</p>
+        <div>
+          <h3>Undergraduate Research Assistant</h3>
+          <p>TÜBİTAK, <span class="nowrap">Apr 2022 &ndash; Jul 2023</span></p>
+          <ul>
+            <li>Conducted research on Federated Averaging and Semi-Supervised Federated Learning for medical-data settings.</li>
+            <li>Implemented and benchmarked three Semi-Supervised Federated Learning variants against Supervised FedAvg baselines, improving accuracy under limited-label conditions.</li>
+          </ul>
         </div>
-      </article>
-
-      <article class="role">
-        <div class="role-head">
-          <p class="role-date">Sep 2018 &ndash; Jun 2023</p>
-          <p>İstanbul</p>
-        </div>
-        <div class="role-body">
+        <div>
           <h3>BSc, Computer Science and Engineering</h3>
-          <p class="role-org">Marmara University</p>
-        <p>GPA: 3.4/4.0 (Honor Student). Graduation project: modified and benchmarked several Semi-Supervised Federated Learning architectures on real-world medical datasets.</p>
+          <p>Marmara University, <span class="nowrap">Sep 2018 &ndash; Jun 2023</span></p>
+          <p class="muted">GPA: 3.4/4.0 (Honor Student). Graduation project: modified and benchmarked several Semi-Supervised Federated Learning architectures on real-world medical datasets.</p>
         </div>
-      </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <span id="publications"></span>
+    <div class="wrap research">
+      <div>
+        <div class="tissue">
+          <img src="assets/drawings/tissue-he.svg" width="300" height="300" alt="Drawing of breast tissue in pink and purple H&amp;E stain" loading="lazy">
+          <img src="assets/drawings/tissue-ihc.svg" width="300" height="300" alt="Drawing of the same tissue with a brown IHC stain on the cell membranes" loading="lazy">
+        </div>
+        <p class="caption muted">H&amp;E on the left, IHC on the right. A drawing, not a result.</p>
+      </div>
+      <div>
+        <h2>H&amp;E &rarr; IHC image generation (MSc Thesis)</h2>
+        <p>Generative deep learning pipeline translating H&amp;E-stained breast cancer histopathology images into virtual IHC stains, with a wavelet-based loss function for improved staining fidelity.</p>
+        <p class="muted">MSc, Computer Engineering, Yıldız Technical University, <span class="nowrap">Feb 2025 &ndash; Present</span>. GPA: 4.0/4.0. Research focus: computer vision, deep learning, and image-to-image generation.</p>
+        <p class="pub">Y. Tarakçı and G. Bilgin, &ldquo;Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&amp;E in Breast Cancer Histopathology Images,&rdquo; in <em>2026 34th Signal Processing and Communications Applications Conference (SIU)</em>, 2026, pp. 1&ndash;4. <a href="https://doi.org/10.1109/SIU71813.2026.11636639" rel="noopener" target="_blank">doi:10.1109/SIU71813.2026.11636639</a></p>
+      </div>
     </div>
   </section>
 
@@ -326,23 +362,23 @@
     </div>
   </section>
 
-  <section id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <div class="contact-row">
-        <a class="btn btn-primary" href="mailto:yasintarakci42@gmail.com">yasintarakci42@gmail.com</a>
-        <a class="btn btn-ghost" href="https://github.com/ysntrkc" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/yasintarakci" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-ghost" href="cv/yasin_tarakci_cv.pdf" download>Download CV</a>
-      </div>
-    </div>
-  </section>
-
 </main>
 
-<footer>
+<footer id="contact">
+  <svg class="maidens-tower" viewBox="0 0 220 130" aria-hidden="true">
+    <path d="M20 118 Q40 104 70 104 H160 Q190 106 204 118 Z"/>
+    <path d="M58 104 V74 H104 V104 Z M54 76 L81 60 L108 76 Z"/>
+    <path d="M104 104 V44 H138 V104 Z M100 46 H142 V40 H100 Z M107 40 V26 H135 V40 Z M104 27 Q121 6 138 27 Z M120 14 H122 V-4 H120 Z"/>
+    <path d="M138 104 V84 H166 V104 Z"/>
+    <g class="city-light"><path d="M66 82 h6 v9 h-6 z M80 82 h6 v9 h-6 z M112 54 h5 v9 h-5 z M124 54 h5 v9 h-5 z M112 72 h5 v9 h-5 z M124 72 h5 v9 h-5 z M145 90 h5 v7 h-5 z M118 30 h6 v7 h-6 z"/></g>
+  </svg>
   <div class="wrap">
-    <p>&copy; 2026 Yasin Tarakçı</p>
+    <h2>Contact</h2>
+    <a href="mailto:yasintarakci42@gmail.com">yasintarakci42@gmail.com</a>
+    <a href="https://github.com/ysntrkc" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/yasintarakci" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="cv/yasin_tarakci_cv.pdf" download>Download CV</a>
+    <small>&copy; 2026 Yasin Tarakçı</small>
   </div>
 </footer>
 
@@ -350,15 +386,24 @@
 (function () {
   var root = document.documentElement;
   var btn = document.getElementById('theme-toggle');
-  function label() {
-    btn.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  var themeColor = document.querySelector('meta[name="theme-color"]');
+  function isDark() { return root.dataset.theme === 'dark'; }
+  function update() {
+    btn.setAttribute('aria-label', isDark() ? 'Switch to light theme' : 'Switch to dark theme');
+    themeColor.content = isDark() ? '#1d1b45' : '#ffb27d';
   }
+  // Lets the browser load the screenshots of the other theme.
+  function showBoth() { root.classList.add('both-shots'); }
+  btn.addEventListener('pointerenter', showBoth);
+  btn.addEventListener('focus', showBoth);
   btn.addEventListener('click', function () {
-    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    showBoth();
+    root.offsetWidth; // Apply the class first, so the screenshots fade in.
+    root.dataset.theme = isDark() ? 'light' : 'dark';
     try { localStorage.theme = root.dataset.theme; } catch (e) {}
-    label();
+    update();
   });
-  label();
+  update();
 })();
 </script>
 
