@@ -56,10 +56,10 @@
         </p>
         <div>
           <p>
-            At <strong>MDP Group</strong> I lead backend development of an enterprise e&#8209;tendering platform, where I also
-            work on its AI features and frontend, and build LLM- and vision-language-model-powered services for
-            support automation and document verification. I am also pursuing an MSc in Computer Engineering, with research in computer vision and
-            deep learning.
+            At <strong>MDP Group</strong> I lead the backend of an enterprise e&#8209;tendering platform, and contribute to
+            its AI features and frontend. I also work on AI services that use LLMs and vision models for customer
+            support and document verification. Alongside this, I am pursuing an MSc in Computer Engineering, with
+            research in computer vision and deep learning.
           </p>
           <p>
             I build and run open-source apps end to end as well: APIs and servers, plus the web, desktop, and
@@ -154,29 +154,29 @@
           <h4>Enterprise e-tendering platform</h4>
           <p class="tech">Node.js, Express, SQL Server, Redis, RabbitMQ, Socket.IO, SAP, React</p>
           <ul>
-            <li>Lead backend development, and contribute to the AI features and frontend, of a platform that serves two enterprise customers from one codebase and covers five tender types, from preliminary offers to live auctions.</li>
-            <li>Built the real-time bidding layer with Socket.IO and Redis, so participants see price and ranking changes as they happen.</li>
-            <li>Built a weighted multi-criteria bid evaluation engine that scores suppliers on price, delivery, quality, and compliance, and shows buyers how each score was calculated.</li>
-            <li>Automated tender creation from open SAP purchase requisitions and wrote award decisions back to SAP as purchase orders and contracts.</li>
-            <li>Developed tender screens in React for both customers, and integrated the AI negotiation and chat assistant services, built by other developers, into the platform.</li>
+            <li>Lead the backend, and also work on the AI features and the React frontend, of a platform that serves two enterprise customers and supports five tender types, including live auctions.</li>
+            <li>Built real-time bidding with Socket.IO and Redis, so participants see price and ranking changes as they happen.</li>
+            <li>Built a bid evaluation engine that scores suppliers on price, delivery, quality, and compliance, and shows buyers how each score was calculated.</li>
+            <li>Automated tender creation from SAP purchase requisitions, and sent the results back to SAP as purchase orders and contracts.</li>
+            <li>Developed tender screens in React for both customers, and integrated AI negotiation and chat assistant services, built by other developers, into the platform.</li>
           </ul>
           <h4>Supplier relationship management product</h4>
           <p class="tech">Node.js, Express, SQL Server, RabbitMQ, SAP, React</p>
           <ul>
-            <li>Developed core modules of a multi-tenant product within a larger team, including supplier evaluation with versioned criteria sets, period-based scoring, surveys, and traceable score history.</li>
-            <li>Built a configurable reporting layer in which administrators define report pages over SAP endpoints without code changes.</li>
+            <li>Developed core modules of a multi-tenant product as part of a larger team, including supplier evaluation with configurable criteria, scoring periods, surveys, and score history.</li>
+            <li>Built a reporting module in which administrators create report pages from SAP data without code changes.</li>
           </ul>
           <h4>AI services</h4>
           <p class="tech">Python, FastAPI, PostgreSQL, pgvector, Azure AI Foundry, Docker</p>
           <ul>
-            <li>Designed and built a RAG service that retrieves similar past tickets from about 11,000 Jira tickets and drafts cited resolution suggestions, running on local open-source models or Azure.</li>
-            <li>Improved its answers with vision-model captions for screenshots, reranking, a confidence gate that withholds weak answers, and an evaluation set for tuning retrieval.</li>
-            <li>Extended an AI document verification service with rules for sole proprietors, and integrated it with the supplier portal and SAP through a Node.js middleware.</li>
+            <li>Designed and built a RAG service that finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources. It runs on local open-source models or on Azure.</li>
+            <li>Improved its answers by describing screenshots with a vision model, reranking search results, and holding back suggestions with low confidence.</li>
+            <li>Extended an AI document verification service with new rules, and connected it to the supplier portal and SAP.</li>
           </ul>
           <h4>Other enterprise products</h4>
           <ul>
-            <li>Developed 90% of the backend of 5 core applications in a major B2B project, used by over 1,500 employees.</li>
-            <li>Contributed features to oneri.io, the company's flagship continuous improvement product, over three years, and built integrations that synchronize employee data from customer systems.</li>
+            <li>Developed 90% of the backend of five core applications in a major B2B project, used by over 1,500 employees.</li>
+            <li>Contributed features to oneri.io, the company's flagship continuous improvement product, over three years, and built integrations that import employee data from customer systems.</li>
             <li>Set up CI/CD with Jenkins and Docker, reducing downtime and increasing operational efficiency by 65%.</li>
           </ul>
         </div>
@@ -227,8 +227,8 @@
           <p>Multi-tenant product covering supplier applications, orders, contracts, quality, and evaluation. Within a larger team, I built core modules: supplier evaluation with traceable scoring, and report pages that administrators define without code changes.</p>
         </article>
         <article class="item">
-          <h3>LLM-powered support ticket recommendation</h3>
-          <p>Finds similar past tickets among about 11,000 Jira tickets and drafts a cited resolution. I designed and built it: vision-model captions for screenshots, vector search, reranking, and a confidence gate that withholds weak answers.</p>
+          <h3>Support ticket recommendation with LLMs</h3>
+          <p>Finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources. I designed and built it, including screenshot descriptions from a vision model, vector search, reranking, and holding back suggestions with low confidence.</p>
         </article>
         <article class="item">
           <h3>AI document verification</h3>
