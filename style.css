@@ -435,6 +435,8 @@ section { padding-top: var(--section-gap); }
 }
 
 .research p { margin-top: 12px; }
+.research h3 { margin-top: 28px; }
+.research h3 + p { margin-top: 6px; }
 .research .caption { font-size: 0.875rem; }
 .research a { overflow-wrap: anywhere; }
 
