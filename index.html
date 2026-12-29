@@ -58,7 +58,7 @@
           <p>
             At <strong>MDP Group</strong> I lead backend development of an enterprise e&#8209;tendering platform, where I also
             work on its AI features and frontend, and build LLM- and vision-language-model-powered services for
-            support automation and document understanding. I am also pursuing an MSc in Computer Engineering, with research in computer vision and
+            support automation and document verification. I am also pursuing an MSc in Computer Engineering, with research in computer vision and
             deep learning.
           </p>
           <p>
@@ -151,14 +151,34 @@
         <div class="role-body">
           <h3>Software Developer</h3>
           <p class="role-org">MDP Group</p>
-        <ul>
-          <li>Lead backend development of an enterprise e-tendering platform, and work on its AI features and frontend &mdash; two enterprise customers on one backend, five tender types, Node.js, SQL Server, RabbitMQ, Redis, React.</li>
-          <li>Built the real-time bidding layer with Socket.IO and Redis, and the SAP integration that creates tenders from open purchase requisitions and writes awards back as purchase orders and contracts.</li>
-          <li>Built a weighted multi-criteria bid evaluation engine that shows buyers how each supplier's score was calculated, integrated the AI negotiation and chat assistant services, and developed tender screens in React for both customers.</li>
-          <li>Built an end-to-end LLM-powered support-ticket recommendation service: tickets and screenshots enriched with vision-language model descriptions, embedded, and retrieved via a vector store to draft candidate resolutions.</li>
-          <li>Delivered an AI-driven document compliance and information-extraction service (OCR + LLM pipeline) for enterprise document workflows.</li>
-          <li>Spearheaded 90% of the backend development of 5 core applications used by 1,500+ employees; CI/CD with Jenkins and Docker reduced downtime and increased operational efficiency by 65%.</li>
-        </ul>
+          <h4>Enterprise e-tendering platform</h4>
+          <p class="tech">Node.js, Express, SQL Server, Redis, RabbitMQ, Socket.IO, SAP, React</p>
+          <ul>
+            <li>Lead backend development, and contribute to the AI features and frontend, of a platform that serves two enterprise customers from one codebase and covers five tender types, from preliminary offers to live auctions.</li>
+            <li>Built the real-time bidding layer with Socket.IO and Redis, so participants see price and ranking changes as they happen.</li>
+            <li>Built a weighted multi-criteria bid evaluation engine that scores suppliers on price, delivery, quality, and compliance, and shows buyers how each score was calculated.</li>
+            <li>Automated tender creation from open SAP purchase requisitions and wrote award decisions back to SAP as purchase orders and contracts.</li>
+            <li>Developed tender screens in React for both customers, and integrated the AI negotiation and chat assistant services, built by other developers, into the platform.</li>
+          </ul>
+          <h4>Supplier relationship management product</h4>
+          <p class="tech">Node.js, Express, SQL Server, RabbitMQ, SAP, React</p>
+          <ul>
+            <li>Developed core modules of a multi-tenant product within a larger team, including supplier evaluation with versioned criteria sets, period-based scoring, surveys, and traceable score history.</li>
+            <li>Built a configurable reporting layer in which administrators define report pages over SAP endpoints without code changes.</li>
+          </ul>
+          <h4>AI services</h4>
+          <p class="tech">Python, FastAPI, PostgreSQL, pgvector, Azure AI Foundry, Docker</p>
+          <ul>
+            <li>Designed and built a RAG service that retrieves similar past tickets from about 11,000 Jira tickets and drafts cited resolution suggestions, running on local open-source models or Azure.</li>
+            <li>Improved its answers with vision-model captions for screenshots, reranking, a confidence gate that withholds weak answers, and an evaluation set for tuning retrieval.</li>
+            <li>Extended an AI document verification service with rules for sole proprietors, and integrated it with the supplier portal and SAP through a Node.js middleware.</li>
+          </ul>
+          <h4>Other enterprise products</h4>
+          <ul>
+            <li>Developed 90% of the backend of 5 core applications in a major B2B project, used by over 1,500 employees.</li>
+            <li>Contributed features to oneri.io, the company's flagship continuous improvement product, over three years, and built integrations that synchronize employee data from customer systems.</li>
+            <li>Set up CI/CD with Jenkins and Docker, reducing downtime and increasing operational efficiency by 65%.</li>
+          </ul>
         </div>
       </article>
 
@@ -203,12 +223,20 @@
           <p>Turns SAP purchase requisitions into tenders, collects supplier bids in five tender types including live auctions, and writes the results back to SAP. I lead the backend and also work on the AI side (explainable bid scoring, AI negotiation and chat assistant integration) and the React frontend.</p>
         </article>
         <article class="item">
-          <h3>LLM-powered support ticket recommendation</h3>
-          <p>Tickets and screenshots normalized, enriched with vision-language model descriptions, embedded, and stored in a vector store; incoming tickets retrieve similar historical cases and an LLM drafts a candidate resolution.</p>
+          <h3>Supplier relationship management product</h3>
+          <p>Multi-tenant product covering supplier applications, orders, contracts, quality, and evaluation. Within a larger team, I built core modules: supplier evaluation with traceable scoring, and report pages that administrators define without code changes.</p>
         </article>
         <article class="item">
-          <h3>Document compliance &amp; OCR pipeline</h3>
-          <p>End-to-end OCR + LLM pipeline for enterprise document workflows (signature circulars, OHS certificates, ISO certifications) &mdash; extraction schema, validation rules, and backend integration.</p>
+          <h3>LLM-powered support ticket recommendation</h3>
+          <p>Finds similar past tickets among about 11,000 Jira tickets and drafts a cited resolution. I designed and built it: vision-model captions for screenshots, vector search, reranking, and a confidence gate that withholds weak answers.</p>
+        </article>
+        <article class="item">
+          <h3>AI document verification</h3>
+          <p>Service that classifies supplier documents, extracts their data, and checks it against the application. I added the rules for sole proprietors (identity, barcode, signature, and document age) and the Node.js integration with the supplier portal and SAP.</p>
+        </article>
+        <article class="item">
+          <h3>oneri.io</h3>
+          <p>Continuous improvement product for employee suggestions, kaizen, near-miss reports, 5S, and audits. I contributed features over three years and built the integrations that bring in employee data from customer systems.</p>
         </article>
         <article class="item">
           <h3>H&amp;E &rarr; IHC image generation (MSc Thesis)</h3>
@@ -270,7 +298,11 @@
         </div>
         <div>
           <dt>Backend</dt>
-          <dd>Node.js, Spring Boot, FastAPI, PostgreSQL, MSSQL, MongoDB, Redis, RabbitMQ, Socket.IO / WebSockets, SAP ERP integration</dd>
+          <dd>Node.js, Express, Spring Boot, FastAPI, RabbitMQ, Redis, Socket.IO / WebSockets, SAP ERP integration</dd>
+        </div>
+        <div>
+          <dt>Databases</dt>
+          <dd>SQL Server, PostgreSQL, MongoDB, pgvector</dd>
         </div>
         <div>
           <dt>AI &amp; ML</dt>
